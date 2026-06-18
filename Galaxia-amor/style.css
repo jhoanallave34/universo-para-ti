@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  background: radial-gradient(circle at center, #061827 0%, #000000 70%);
+  overflow: hidden;
+  color: white;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+#inicio {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tarjeta {
+  width: 600px;
+  padding: 50px;
+  text-align: center;
+  border-radius: 35px;
+  background: rgba(4, 15, 30, 0.82);
+  border: 1px solid rgba(0, 217, 255, 0.45);
+  box-shadow:
+    0 0 45px rgba(0, 217, 255, 0.45),
+    inset 0 0 35px rgba(255, 255, 255, 0.07);
+}
+
+.detalle {
+  font-size: 12px;
+  letter-spacing: 5px;
+  color: #8beeff;
+}
+
+h1 {
+  font-size: 62px;
+  margin: 15px 0;
+  color: #00d9ff;
+  text-shadow:
+    0 0 20px #00d9ff,
+    0 0 50px #00d9ff;
+}
+
+h2 {
+  font-size: 34px;
+  margin: 10px 0;
+}
+
+.frase {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #eafcff;
+}
+
+button {
+  margin-top: 25px;
+  padding: 17px 48px;
+  border: none;
+  border-radius: 40px;
+  background: linear-gradient(90deg, #7b5cff, #00d9ff);
+  color: white;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  box-shadow:
+    0 0 30px #00d9ff,
+    0 0 60px rgba(0, 217, 255, 0.5);
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.08);
+}
+
+.nota {
+  margin-top: 25px;
+  font-size: 13px;
+  color: #9beeff;
+  opacity: 0.8;
+}
+
+#escena3d {
+  display: none;
+  width: 100vw;
+  height: 100vh;
+}
